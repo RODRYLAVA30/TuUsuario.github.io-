@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodrigo Chavez Lopez - Desarrollador de Apps</title>
+  <meta name="description" content="Desarrollador de aplicaciones móviles Android. Creador de StarMaker Uploader." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0D0D1A;
+      color: #ECEDEE;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #7B2FBE, #E91E8C);
+      padding: 60px 24px 48px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.85);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 4px 16px;
+      font-size: 0.85rem;
+      color: #fff;
+      margin-top: 12px;
+    }
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    .card {
+      background: #1e2022;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #ECEDEE;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card h2 span.icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: #7B2FBE22;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+    .card p {
+      color: #9BA1A6;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .app-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #151718;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 16px;
+      margin-top: 12px;
+      text-decoration: none;
+      transition: border-color 0.2s;
+    }
+    .app-card:hover { border-color: #7B2FBE; }
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #7B2FBE, #E91E8C);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      flex-shrink: 0;
+    }
+    .app-info h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ECEDEE;
+    }
+    .app-info p {
+      font-size: 0.85rem;
+      color: #9BA1A6;
+      margin-top: 2px;
+    }
+    .tag {
+      display: inline-block;
+      background: #7B2FBE22;
+      color: #C084FC;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 0.75rem;
+      margin-top: 6px;
+    }
+    .privacy-section {
+      background: #151718;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+    .privacy-section h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #ECEDEE;
+      margin-bottom: 8px;
+    }
+    .privacy-section p {
+      font-size: 0.85rem;
+      color: #9BA1A6;
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: #687076;
+      font-size: 0.85rem;
+      border-top: 1px solid #1e2022;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rodrigo Chavez Lopez</h1>
+    <p>Desarrollador de Aplicaciones Móviles Android</p>
+    <span class="badge">📱 Android Developer</span>
+  </header>
+
+  <main>
+    <!-- Aplicaciones -->
+    <div class="card">
+      <h2><span class="icon">🚀</span> Mis Aplicaciones</h2>
+      <p>Aplicaciones móviles desarrolladas para Android disponibles en Google Play.</p>
+      <div class="app-card">
+        <div class="app-icon">⭐</div>
+        <div class="app-info">
+          <h3>StarMaker Uploader</h3>
+          <p>Sube pistas de karaoke a StarMaker desde tu móvil Android con editor de sincronización de letras.</p>
+          <span class="tag">Android</span>
+          <span class="tag" style="background:#E91E8C22;color:#F472B6;margin-left:4px;">Karaoke</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Política de Privacidad -->
+    <div class="card">
+      <h2><span class="icon">🔒</span> Política de Privacidad</h2>
+      <div class="privacy-section">
+        <h3>StarMaker Uploader</h3>
+        <p>
+          Esta aplicación no recopila, almacena ni comparte datos personales de los usuarios.
+          Los archivos de audio seleccionados se procesan únicamente en el dispositivo del usuario y no se envían a ningún servidor externo.
+          Los datos de historial de pistas se almacenan localmente en el dispositivo mediante AsyncStorage y no son accesibles por terceros.
+        </p>
+        <br/>
+        <p>
+          Esta aplicación utiliza <strong>Google AdMob</strong> para mostrar anuncios publicitarios.
+          AdMob puede recopilar datos de uso e identificadores de dispositivo conforme a su
+          <a href="https://policies.google.com/privacy" style="color:#C084FC;">Política de Privacidad</a>.
+        </p>
+        <br/>
+        <p>
+          Para cualquier consulta sobre privacidad, contacta a:
+          <strong style="color:#C084FC;">rodrigochavezlopez2014@gmail.com</strong>
+        </p>
+      </div>
+    </div>
+
+    <!-- Contacto -->
+    <div class="card">
+      <h2><span class="icon">✉️</span> Contacto</h2>
+      <p>
+        Para soporte técnico, reportar errores o sugerencias, escríbeme a:
+        <br/><br/>
+        <strong style="color:#C084FC;">rodrigochavezlopez2014@gmail.com</strong>
+      </p>
+    </div>
+
+    <!-- Aviso AdMob -->
+    <div class="card" style="border-color:#7B2FBE44;">
+      <h2><span class="icon">📢</span> Publicidad</h2>
+      <p>
+        Las aplicaciones de este desarrollador pueden mostrar anuncios de Google AdMob.
+        El ID de editor es: <code style="color:#C084FC;background:#7B2FBE22;padding:2px 6px;border-radius:4px;">pub-9460766666284310</code>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Rodrigo Chavez Lopez. Todos los derechos reservados.</p>
+    <p style="margin-top:6px;"><a href="/app-ads.txt" style="color:#7B2FBE;">app-ads.txt</a></p>
+  </footer>
+</body>
+</html>
